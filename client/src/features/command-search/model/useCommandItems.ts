@@ -7,7 +7,7 @@ import {
   Building2, Package, ShoppingCart, Receipt, Contact, Settings,
   ArrowLeftRight, ClipboardCheck, ScrollText, Handshake, BarChart3,
   Upload, DatabaseBackup, Moon, Sun, Search, Barcode, CalendarCheck, Trash2,
-  HandCoins, Wallet, Radar, BellRing,
+  HandCoins, Wallet, Radar, BellRing, CircleHelp,
 } from 'lucide-react';
 import { useAuthStore } from '@/entities/session';
 import { useItemByCode } from '@/entities/item';
@@ -38,6 +38,14 @@ function getCorePages(args: ItemBuilderArgs): CommandItem[] {
       icon: Home,
       keywords: ['bosh', 'asosiy', 'dashboard', 'main'],
       perform: () => { navigate('/'); close(); },
+    },
+    {
+      id: 'page-guide',
+      title: t('nav.guide'),
+      category: 'pages',
+      icon: CircleHelp,
+      keywords: ['qoida', 'yoriqnoma', 'guide', 'правила', 'help', 'yordam'],
+      perform: () => { navigate('/guide'); close(); },
     },
   ];
 

@@ -68,7 +68,8 @@
     "shrinkSidebar": "Yon panelni yig'ish (⌘B)",
     "expandSidebar": "Yon panelni yoyish (⌘B)",
     "watches": "Kuzatuvlar",
-    "matches": "Takliflar"
+    "matches": "Takliflar",
+    "guide": "Qanday ishlash kerak"
   },
   "auth": {
     "title": "Tizimga kirish",
@@ -907,34 +908,6 @@
     "confirmSubtitle": "Sotuvni yakunlashdan oldin summalarni tekshiring.",
     "confirmComplete": "Sotuvni yakunlash"
   },
-  "help": {
-    "title": "Yordam",
-    "subtitle": "Kundalik ish uchun qisqa maslahatlar",
-    "sell": {
-      "t": "Tez sotish",
-      "d": "Qurilmani skanerlang, narxni kiriting, naqd yoki karta tanlang va yakunlang. To'liq to'lanmasa — mijoz tanlang."
-    },
-    "scan": {
-      "t": "Istalgan joydan skanerlang",
-      "d": "Yuqoridagi skaner maydoni orqali istalgan ekrandan qurilmani oching."
-    },
-    "minPrice": {
-      "t": "Eng kam narx",
-      "d": "Mahsulotning eng kam narxidan past sota olmaysiz. Arzonroq kerak bo'lsa — egasiga ayting."
-    },
-    "debt": {
-      "t": "Qarzlar",
-      "d": "To'lanmagan sotuv uchun mijoz kerak. Mijozni oching va to'lov qo'shing — balans o'zi yangilanadi."
-    },
-    "returns": {
-      "t": "Qaytarishlar",
-      "d": "Qaytarish mahsulotni omborga qaytaradi (yoki nuqsonli deb belgilaydi) va pulni o'zi to'g'rilaydi."
-    },
-    "noDelete": {
-      "t": "O'chira olmayapsizmi?",
-      "d": "Xodimlar o'tgan yozuvlarni o'chira yoki tahrirlay olmaydi. Xato bo'lsa — egasiga ayting."
-    }
-  },
   "customers": {
     "debt": "Qarzdorlik (nasiya)",
     "onlyDebtors": "Qarzdorlar",
@@ -1548,7 +1521,10 @@
     "noteTitle": "Taklif izohi",
     "notePlaceholder": "Izoh yozing (500 belgigacha)",
     "noteSaved": "Izoh saqlandi",
-    "condition": { "new": "Yangi", "used": "Ishlatilgan" },
+    "condition": {
+      "new": "Yangi",
+      "used": "Ishlatilgan"
+    },
     "statuses": {
       "NEW": "Yangi",
       "SEEN": "Ko'rildi",
@@ -1562,6 +1538,133 @@
       "BOUGHT": "Sotib olindi",
       "IGNORED": "O'tkazib yuborish",
       "NEW": "Qaytarish"
+    }
+  },
+  "guide": {
+    "title": "Qanday ishlash kerak",
+    "subtitle": "Nima qilmoqchi bo'lsangiz, shuni bosing.",
+    "sections": {
+      "daily": "Har kuni",
+      "owner": "Xo'jayin uchun"
+    },
+    "who": {
+      "me": "Siz",
+      "owner": "Xo'jayin",
+      "app": "Dastur o'zi qiladi",
+      "partner": "Hamkor do'kon"
+    },
+    "stepOf": "{{total}} qadamdan {{n}}-si",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "open": "Shu sahifani ochish",
+    "close": "Yopish",
+    "tasks": {
+      "sell": {
+        "title": "Telefon sotish",
+        "s1": "Telefonni skanerlang.",
+        "s2": "Ekranda telefon va uning minimal narxi chiqadi.",
+        "s3": "Narxni yozing va naqd yoki karta tanlang.",
+        "w3": "Minimal narxdan past sota olmaysiz. Xo'jayindan so'rang.",
+        "s4": "Agar mijoz hammasini to'lamasa, uning ismi va telefon raqamini yozing.",
+        "s5": "Chekni bering.",
+        "s6": "Xo'jayin savdoni kun oxirida tekshiradi."
+      },
+      "find": {
+        "title": "Telefonni topish",
+        "s1": "Telefonni skanerlang yoki kodini tepadagi oynaga yozing.",
+        "s2": "Dastur telefonni ochadi: u qayerda va sotilganmi."
+      },
+      "debt": {
+        "title": "Mijoz qarzini to'laydi",
+        "s1": "Mijozni toping.",
+        "s2": "Qancha to'laganini yozing. Har qanday summa bo'ladi.",
+        "s3": "Qarz o'zi kamayadi. Nolga yetganda, qarz yopiladi."
+      },
+      "return": {
+        "title": "Mijoz telefonni qaytaradi",
+        "s1": "Savdoni toping va «Qaytarish»ni bosing.",
+        "s2": "Tanlang: telefon javonga qaytadimi yoki buzuqmi.",
+        "s3": "Qancha pul qaytarganingizni yozing.",
+        "s4": "Dastur ombor va qarzni o'zi to'g'rilaydi."
+      },
+      "receive": {
+        "title": "Mol keldi",
+        "s1": "Yangi partiya oching: kim yuborgan, qaysi sana va mol kimniki.",
+        "s2": "Modelni tanlang va har bir telefonni birma-bir skanerlang.",
+        "s3": "Agar kod dasturda allaqachon bo'lsa, u ogohlantiradi.",
+        "s4": "Xo'jayin narxlarni yozadi.",
+        "s5": "Telefonlar endi omborda."
+      },
+      "walkIn": {
+        "title": "Odamdan telefon olish",
+        "s1": "Telefonni skanerlang yoki IMEI'ni yozing.",
+        "s2": "Agar bu telefon ilgari shu yerda bo'lgan bo'lsa, dastur aytadi.",
+        "s3": "Sotuvchining ismi, telefon raqami, narxi va telefonning holatini yozing.",
+        "s4": "Telefon endi omborda, uni sotish mumkin.",
+        "s5": "Xo'jayin pul to'langanini tasdiqlaydi."
+      },
+      "partner": {
+        "title": "Telefonlarni hamkor do'konga berish",
+        "s1": "Do'konni tanlang va telefonlarni skanerlang.",
+        "s2": "Har bir telefonga minimal narx qo'ying. Qaytarish sanasini qo'shishingiz mumkin.",
+        "s3": "Telefonlar hali bizniki. Ular faqat hamkorda turibdi.",
+        "s4": "Telefon sotilganda hamkor qo'ng'iroq qiladi.",
+        "s5": "O'sha telefonni sotilgan deb belgilang.",
+        "s6": "Sotilmagan telefonlar omborga qaytadi."
+      },
+      "partnerPay": {
+        "title": "Hamkor do'kon to'laydi",
+        "s1": "Dastur do'kon qancha qarz ekanini ko'rsatadi.",
+        "s2": "Qancha to'laganini yozing.",
+        "s3": "Hammasi to'langach, telefon sotilgan hisoblanadi."
+      },
+      "transfer": {
+        "title": "Telefonlarni boshqa joyga ko'chirish",
+        "s1": "Qayerdan va qayerga ekanini tanlang.",
+        "s2": "Telefonlarni skanerlang.",
+        "s3": "Telefonlar darhol yangi joyda bo'ladi."
+      },
+      "count": {
+        "title": "Omborni sanash",
+        "s1": "Joyni tanlang va sanashni boshlang.",
+        "s2": "Javondagi hamma narsani skanerlang.",
+        "s3": "Dastur nima yo'qligini va nima ortiqcha ekanini ko'rsatadi."
+      },
+      "closeDay": {
+        "title": "Kunni yopish",
+        "s1": "Bugun bo'lgan hamma narsani ko'ring.",
+        "s2": "Savdolar, to'lovlar va xarajatlarni tasdiqlang.",
+        "s3": "Naqd va karta pulini sanang va summalarni yozing.",
+        "s4": "Dastur pul kam yoki ortiqcha ekanini ko'rsatadi.",
+        "s5": "Kunni yoping. Yangi kun o'zi ochiladi."
+      },
+      "expense": {
+        "title": "Xarajat yozish",
+        "s1": "Xarajatni yozing va turini tanlang.",
+        "s2": "U sizning qaroringizni kutadi.",
+        "s3": "Tasdiqlasangiz, foyda kamayadi. Hisobga olmasangiz, kamaymaydi."
+      },
+      "supplierPay": {
+        "title": "Yetkazib beruvchiga to'lash",
+        "s1": "Yetkazib beruvchini oching va qancha yuborganingizni yozing.",
+        "s2": "Agar bo'lsa, o'tkazma haqini yozing.",
+        "s3": "Agar bu investor puli bo'lsa, investorni tanlang.",
+        "s4": "Yetkazib beruvchiga qarzingiz kamayadi."
+      },
+      "investorMoney": {
+        "title": "Investor puli",
+        "s1": "Investor bergan pulni va siz qaytargan pulni yozing.",
+        "s2": "Dastur kim kimga qarzdorligini ko'rsatadi."
+      },
+      "profit": {
+        "title": "Foyda qanday bo'linadi",
+        "s1": "$1,000 ga olindi, ustiga $30 yetkazish. Telefonning tannarxi $1,030.",
+        "s2": "$1,200 ga sotildi. Foyda $170.",
+        "s3": "Investor 70% oladi: $119. Sizda $51 qoladi.",
+        "s4": "Foyda faqat telefon to'liq to'langanda hisoblanadi.",
+        "w4": "Nasiyaga sotilgan yoki hamkorda turgan telefon hali foyda bermaydi.",
+        "s5": "Eski savdolar hech qachon o'zgarmaydi, keyin ulushni o'zgartirsangiz ham."
+      }
     }
   }
 }

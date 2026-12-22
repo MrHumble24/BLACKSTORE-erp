@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { PanelLeftClose, PanelLeftOpen } from 'lucide-react';
 import { Button } from '@/shared/ui';
 import { cn } from '@/shared/lib';
-import { HOME_NAV_ITEM } from '../model/navConfig';
+import { HOME_NAV_ITEM, GUIDE_NAV_ITEM } from '../model/navConfig';
 import { useSidebarStore } from '../model/sidebar.store';
 import { useVisibleNav } from '../lib/useVisibleNav';
 import { findActiveItem } from '../lib/findActiveItem';
@@ -32,6 +32,14 @@ export function SidebarNavList({ onNavigate, isShrunk }: SidebarNavListProps) {
         icon={HOME_NAV_ITEM.icon}
         label={t(HOME_NAV_ITEM.labelKey)}
         isActive={activeMatch?.item.to === HOME_NAV_ITEM.to}
+        onClick={onNavigate}
+        isShrunk={isShrunk}
+      />
+      <SidebarItem
+        to={GUIDE_NAV_ITEM.to}
+        icon={GUIDE_NAV_ITEM.icon}
+        label={t(GUIDE_NAV_ITEM.labelKey)}
+        isActive={pathname === GUIDE_NAV_ITEM.to}
         onClick={onNavigate}
         isShrunk={isShrunk}
       />

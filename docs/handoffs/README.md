@@ -31,6 +31,7 @@ One file per task handed to an agent. Paste the file's content as the first mess
 | F32 | Walk-in payout confirmation: a walk-in purchase leaves the drawer only when the Admin confirms the payout (close-day page or device panel), on the day it is confirmed (client change request) | W5, FR-25, F13, F30 |
 | F33 | Sale confirmation: a sale's payments count in the drawer only once the Admin confirms the sale on the close-day page (or sale page); debt, profit and status unchanged (client change request) | F13, F30, F32, BR-6, BR-8 |
 | F34 | Telegram device Watcher: ERP-owned watches pushed to the Watcher, matches received by signed webhook, owner alert, Watcher heartbeat + down alert (client change request 2026-10-27; Watcher itself lives in `../MALIKA-WATCHER`) | BR-8, BR-9, BR-11 (exception), BR-12, FR-29, FR-30, NFR Security |
+| F36 | In-app guide "How to work" (`/guide`): everyday tasks as big cards, steps one at a time in plain words, visible to every user by permission; replaces the header help dialog (client change request 2026-12-22, frontend only; final spec `F36-FE-04`) | FR-32, FR-29, W1–W7, F13, F27, F32, F33 |
 
 ## Parallel tasks
 
