@@ -1,6 +1,7 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { LogOut, User as UserIcon, Menu, Search, Barcode, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
+import { LogOut, User as UserIcon, Menu, Search, Barcode, PanelLeftClose, PanelLeftOpen, HelpCircle } from 'lucide-react';
 import { Button, Badge, Sheet, SheetContent } from '@/shared/ui';
 import { useAuthStore, useLogout } from '@/features/auth';
 import type { User } from '@/entities/user';
@@ -9,7 +10,6 @@ import { CommandTrigger, useCommandStore } from '@/features/command-search';
 import { useSidebarStore } from '../model/sidebar.store';
 import { SidebarNavList } from './AppSidebar';
 import { LanguageSwitcher } from './LanguageSwitcher';
-import { HelpDialog } from './HelpDialog';
 import { ThemeToggle } from '@/features/theme';
 
 interface MobileNavDrawerProps {
@@ -181,7 +181,16 @@ export function AppHeader() {
 
         <div className="flex items-center gap-2 sm:gap-3">
           {user && <HeaderUserBadge user={user} />}
-          <HelpDialog />
+          <Button
+            asChild
+            variant="ghost"
+            size="icon"
+            className="h-8 w-8 text-slate hover:text-ink rounded-full cursor-pointer"
+          >
+            <Link to="/guide" aria-label={t('guide.title')} title={t('guide.title')}>
+              <HelpCircle className="h-4 w-4" />
+            </Link>
+          </Button>
           <ThemeToggle />
           <div className="hidden sm:block">
             <LanguageSwitcher />

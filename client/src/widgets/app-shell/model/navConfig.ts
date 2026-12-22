@@ -5,7 +5,7 @@ import {
   Package, HandCoins, Building2, Upload,
   CalendarCheck, Wallet, BarChart3, Coins,
   Users, MapPin, Shapes, Settings, DatabaseBackup, ScrollText,
-  Send, Trash2, Radar, BellRing,
+  Send, Trash2, Radar, BellRing, CircleHelp,
 } from 'lucide-react';
 import type { Permission } from '@/shared/config/permissions';
 
@@ -31,6 +31,13 @@ export const HOME_NAV_ITEM: NavItem = {
   end: true,
   icon: Home,
   labelKey: 'nav.home',
+};
+
+/** Guide item: open to every user, shown directly under Home, outside the collapsible groups. */
+export const GUIDE_NAV_ITEM: NavItem = {
+  to: '/guide',
+  icon: CircleHelp,
+  labelKey: 'nav.guide',
 };
 
 /** All 6 navigation groups in operational shop order: sell → stock → buy → finance → settings → superAdmin. */

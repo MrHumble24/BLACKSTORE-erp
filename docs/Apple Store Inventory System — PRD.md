@@ -173,6 +173,7 @@ Each requirement is done when its acceptance criteria pass. The last column link
 | FR-29 | Roles | Staff cannot see cost or profit, cannot delete or edit past records, cannot manage users | #26 |
 | FR-30 | Audit log | Every create, change and delete is saved with user, time, and before/after values; Admin can view it | #27 |
 | FR-31 | Backups | A backup is sent to a private Telegram group every day, plus a second copy elsewhere; Admin can restore | #29 |
+| FR-32 | In-app guide | A "How to work" page shows everyday tasks as big cards (sell a phone, customer pays a debt, goods arrived, close the day…). Tapping a task shows its steps one at a time in plain words, in Uzbek, Russian and English, and a button to open the right page. Every user can open it and sees only the tasks their permissions allow; seller tasks never mention cost or profit (FR-29). It shows no live numbers (F36 change request, Dec 2026) | — |
 
 ## Business rules
 

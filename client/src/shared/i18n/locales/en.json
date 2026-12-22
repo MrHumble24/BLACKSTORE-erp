@@ -68,7 +68,8 @@
     "shrinkSidebar": "Collapse sidebar (⌘B)",
     "expandSidebar": "Expand sidebar (⌘B)",
     "watches": "Watches",
-    "matches": "Offers"
+    "matches": "Offers",
+    "guide": "How to work"
   },
   "auth": {
     "title": "Sign in",
@@ -907,34 +908,6 @@
     "confirmSubtitle": "Check the amounts before completing this sale.",
     "confirmComplete": "Complete sale"
   },
-  "help": {
-    "title": "Help",
-    "subtitle": "Quick tips for everyday work",
-    "sell": {
-      "t": "Sell fast",
-      "d": "Scan a device, set the price, choose cash or card, then finish. If it isn't fully paid, pick a customer."
-    },
-    "scan": {
-      "t": "Scan from anywhere",
-      "d": "Use the scan box at the top to open any device from any screen."
-    },
-    "minPrice": {
-      "t": "Minimum price",
-      "d": "You can't sell below an item's minimum price. Ask the owner if a customer needs a lower price."
-    },
-    "debt": {
-      "t": "Debts",
-      "d": "An unpaid sale needs a customer. Open the customer and add a payment; the balance updates itself."
-    },
-    "returns": {
-      "t": "Returns",
-      "d": "A return puts the item back in stock (or marks it defective) and corrects the money automatically."
-    },
-    "noDelete": {
-      "t": "Can't delete something?",
-      "d": "Staff can't delete or edit past records. If something is wrong, tell the owner."
-    }
-  },
   "customers": {
     "debt": "Current debt",
     "onlyDebtors": "Owes money",
@@ -1548,7 +1521,10 @@
     "noteTitle": "Offer note",
     "notePlaceholder": "Write a note (up to 500 characters)",
     "noteSaved": "Note saved",
-    "condition": { "new": "New", "used": "Used" },
+    "condition": {
+      "new": "New",
+      "used": "Used"
+    },
     "statuses": {
       "NEW": "New",
       "SEEN": "Seen",
@@ -1562,6 +1538,133 @@
       "BOUGHT": "Bought",
       "IGNORED": "Ignore",
       "NEW": "Restore"
+    }
+  },
+  "guide": {
+    "title": "How to work",
+    "subtitle": "Tap what you want to do.",
+    "sections": {
+      "daily": "Every day",
+      "owner": "For the owner"
+    },
+    "who": {
+      "me": "You",
+      "owner": "The owner",
+      "app": "The program does it",
+      "partner": "The partner shop"
+    },
+    "stepOf": "Step {{n}} of {{total}}",
+    "back": "Back",
+    "next": "Next",
+    "open": "Open this page",
+    "close": "Close",
+    "tasks": {
+      "sell": {
+        "title": "Sell a phone",
+        "s1": "Scan the phone.",
+        "s2": "The screen shows the phone and its lowest price.",
+        "s3": "Type the price and choose cash or card.",
+        "w3": "You cannot sell below the lowest price. Ask the owner.",
+        "s4": "If the customer does not pay everything, write their name and phone number.",
+        "s5": "Give the receipt.",
+        "s6": "The owner checks the sale at the end of the day."
+      },
+      "find": {
+        "title": "Find a phone",
+        "s1": "Scan the phone, or type its code in the box at the top.",
+        "s2": "The program opens the phone: where it is and whether it is sold."
+      },
+      "debt": {
+        "title": "Customer pays a debt",
+        "s1": "Find the customer.",
+        "s2": "Type how much they paid. Any amount is fine.",
+        "s3": "The debt gets smaller by itself. At zero, the debt is closed."
+      },
+      "return": {
+        "title": "Customer returns a phone",
+        "s1": "Find the sale and press Return.",
+        "s2": "Choose: the phone goes back on the shelf, or it is broken.",
+        "s3": "Type how much money you gave back.",
+        "s4": "The program fixes the stock and the debt by itself."
+      },
+      "receive": {
+        "title": "Goods arrived",
+        "s1": "Open a new batch: who sent it, the date and whose goods they are.",
+        "s2": "Choose the model and scan every phone, one by one.",
+        "s3": "If a code is already in the program, it warns you.",
+        "s4": "The owner types the prices.",
+        "s5": "The phones are now in stock."
+      },
+      "walkIn": {
+        "title": "Buy a phone from a person",
+        "s1": "Scan the phone or type its IMEI.",
+        "s2": "If this phone was here before, the program tells you.",
+        "s3": "Write the seller's name, phone number, the price and the phone's condition.",
+        "s4": "The phone is now in stock and can be sold.",
+        "s5": "The owner confirms that the money was paid."
+      },
+      "partner": {
+        "title": "Give phones to a partner shop",
+        "s1": "Choose the shop and scan the phones.",
+        "s2": "Set the lowest price for each phone. You can add a return date.",
+        "s3": "The phones are still ours. They are only staying at the partner.",
+        "s4": "The partner calls when a phone is sold.",
+        "s5": "Mark that phone as sold.",
+        "s6": "Phones that were not sold come back to stock."
+      },
+      "partnerPay": {
+        "title": "Partner shop pays",
+        "s1": "The program shows how much the shop owes.",
+        "s2": "Type how much they paid.",
+        "s3": "When everything is paid, the phone counts as sold."
+      },
+      "transfer": {
+        "title": "Move phones to another place",
+        "s1": "Choose from where and to where.",
+        "s2": "Scan the phones.",
+        "s3": "The phones are in the new place at once."
+      },
+      "count": {
+        "title": "Count the stock",
+        "s1": "Choose the place and start the count.",
+        "s2": "Scan everything on the shelf.",
+        "s3": "The program shows what is missing and what is extra."
+      },
+      "closeDay": {
+        "title": "Close the day",
+        "s1": "Look at everything that happened today.",
+        "s2": "Confirm the sales, the payouts and the expenses.",
+        "s3": "Count the cash and the card money and type the amounts.",
+        "s4": "The program shows if money is missing or extra.",
+        "s5": "Close the day. A new day opens by itself."
+      },
+      "expense": {
+        "title": "Write an expense",
+        "s1": "Write the expense and choose its type.",
+        "s2": "It waits for your decision.",
+        "s3": "Confirm it and it lowers the profit. Leave it out and it does not."
+      },
+      "supplierPay": {
+        "title": "Pay a supplier",
+        "s1": "Open the supplier and type how much you sent.",
+        "s2": "Type the transfer fee, if there was one.",
+        "s3": "If it was an investor's money, choose the investor.",
+        "s4": "What you owe the supplier gets smaller."
+      },
+      "investorMoney": {
+        "title": "Investor money",
+        "s1": "Write the money an investor gives you, and the money you give back.",
+        "s2": "The program shows who owes whom."
+      },
+      "profit": {
+        "title": "How the profit is shared",
+        "s1": "Bought for $1,000, plus $30 for delivery. The phone cost $1,030.",
+        "s2": "Sold for $1,200. The profit is $170.",
+        "s3": "The investor gets 70%: $119. You keep $51.",
+        "s4": "Profit counts only when the phone is fully paid.",
+        "w4": "A phone sold on debt or staying at a partner gives no profit yet.",
+        "s5": "Old sales never change, even if you change the share later."
+      }
     }
   }
 }

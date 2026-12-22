@@ -31,6 +31,7 @@ import { TelegramPage, HardDeletePage } from '@/pages/super-admin';
 import { CloseDayPage } from '@/pages/close-day';
 import { WatchesPage } from '@/pages/watches';
 import { MatchesPage } from '@/pages/matches';
+import { GuidePage } from '@/pages/guide';
 import type { Permission } from '@/shared/config/permissions';
 import { ProtectedRoute } from './ProtectedRoute';
 
@@ -117,6 +118,8 @@ export function AppRoutes() {
         }
       >
         <Route index element={<HomePage />} />
+        {/* Guide is open to every logged-in user, like the home page (no permission). */}
+        <Route path="guide" element={<GuidePage />} />
         {PROTECTED_ROUTES.map(({ path, permission, Component }) => (
           <Route
             key={path}
